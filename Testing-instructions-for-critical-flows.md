@@ -175,6 +175,7 @@ If user's IP is not logged in then user should be get popup message which we ent
 ### Handle restricted visitors - Show them a page
 
 **Description**
+
 If user select Handle restricted visitors - Show them a simple message.
 - Redirect them to selected page.
 
