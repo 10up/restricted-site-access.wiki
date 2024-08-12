@@ -63,7 +63,7 @@ Keep this site from being indexed by search engines.
 
 **Expected result**
 
-It should work as described.
+The setting should be saved successfully, ensuring that search engines are discouraged from indexing the site.
 
 ---
 
