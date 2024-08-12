@@ -67,7 +67,7 @@ The setting should be saved successfully, ensuring that search engines are disco
 
 ---
 
-Restrict site access to visitors who are logged in or allowed by IP address
+### Restrict site access to visitors who are logged in or allowed by IP address
 
 Description
 If you select Site visibility : Restrict site access to visitors who are logged in or allowed by IP address Option Handle restricted visitors and Unrestricted IP addresses section should appear.
@@ -81,7 +81,7 @@ If you select Site visibility : Restrict site access to visitors who are logged 
 
 **Expected result**
 
-It should work as described.
+Upon selecting "Restrict site access to visitors who are logged in or allowed by IP address," the sections for "Handle restricted visitors" and "Unrestricted IP addresses" should appear.
 
 ---
 
