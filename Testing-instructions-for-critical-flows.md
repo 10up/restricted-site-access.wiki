@@ -40,7 +40,7 @@ Include this site in search engine indexes.
 
 1. Login with admin
 1. Active the plugin
-1. Go to Setting > Reading > Search engine visibility 
+1. Go to Setting > Reading 
 1. Select Allow search engines to index this site option
 
 **Expected result**
