@@ -124,6 +124,7 @@ Access the site directly with login and without login after added IP address.
 **Expected result**
 
 If user's IP is whitelisted then user should access the site.
+
 If user's IP is not logged in then user should not access the site, it should be redirected to login screen.
 
 ---
@@ -147,6 +148,7 @@ If user select Handle restricted visitors - Redirect them to a specified web add
 **Expected result**
 
 If user is not logged in then user should redirect to specified web address
+
 If user's IP is not whitelisted then user should redirect to specified web address
 
 ---
@@ -169,6 +171,7 @@ If user select Handle restricted visitors - Show them a simple message.
 **Expected result**
 
 If user is not logged in then user should be get popup message which we entered in Restriction message field.
+
 If user's IP is not logged in then user should be get popup message which we entered in Restriction
 
 ---
@@ -192,6 +195,7 @@ If user select Handle restricted visitors - Show them a simple message.
 **Expected result**
 
 If user is not logged in then user should redirect to page which is selected in settings
+
 If user's IP is not whitelisted then user should redirect to page which is selected in settings
 
 ---
