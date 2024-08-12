@@ -102,6 +102,7 @@ Access the site directly with login and without login.
 **Expected result**
 
 If user is loged in then user should access the site.
+
 If user is not logged in then user should not access the site, it should be redirected to login screen.
 
 ---
