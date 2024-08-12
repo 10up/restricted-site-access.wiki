@@ -106,19 +106,19 @@ If user is not logged in then user should not access the site, it should be redi
 
 ---
 
-Site visibility - Restrict the site access whose IP address are not allowed.
+### Site visibility - Restrict the site access whose IP address are not allowed.
 
 **Description**
 
 Access the site directly with login and without login after added IP address.
 
 **Test steps**
-Login with admin
-Active the plugin
-Go to Settings > Reading
-Select Restrict site access to visitors who are logged in or allowed by IP address
-Select Send them to the WordPress login screen
-Try to access site without login
+1. Login with admin
+1. Active the plugin
+1. Go to Settings > Reading
+1. Select Restrict site access to visitors who are logged in or allowed by IP address
+1. Select Send them to the WordPress login screen
+1. Try to access site without login
 
 **Expected result**
 
@@ -127,7 +127,7 @@ If user's IP is not logged in then user should not access the site, it should be
 
 ---
 
-Handle restricted visitors - Redirect them to a specified web address
+### Handle restricted visitors - Redirect them to a specified web address
 
 Description
 If user select Handle restricted visitors - Redirect them to a specified web address. It should be redirected to specified web address which is entered.
@@ -150,7 +150,7 @@ If user's IP is not whitelisted then user should redirect to specified web addre
 
 ---
 
-Handle restricted visitors - Show them a simple message
+### Handle restricted visitors - Show them a simple message
 
 **Description**
 If user select Handle restricted visitors - Show them a simple message.
@@ -158,12 +158,12 @@ If user select Handle restricted visitors - Show them a simple message.
 
 **Test steps**
 
-Login with admin
-Active the plugin
-Go to Settings > Reading
-Select Restrict site access to visitors who are logged in or allowed by IP address
-Select Show them a simple message
-Enter Restriction message
+1. Login with admin
+1. Active the plugin
+1. Go to Settings > Reading
+1. Select Restrict site access to visitors who are logged in or allowed by IP address
+1. Select Show them a simple message
+1. Enter Restriction message
 
 **Expected result**
 
